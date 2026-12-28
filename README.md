@@ -6,7 +6,7 @@
 
 The United States accounted for **79.0% of recorded sales** across three countries. I built this dashboard to explore whether the sales mix changes by month, coffee type, pack size, roast or loyalty card status.
 
-[![Excel dashboard with monthly coffee sales, country totals, top customers and interactive filters](https://raw.githubusercontent.com/fardiiin/fardiiin.github.io/main/assets/0.jpg)](CoffeeOrdersDashboard.pdf)
+[![Excel dashboard with monthly coffee sales, country totals, top customers and interactive filters](https://raw.githubusercontent.com/fxrdin/fxrdin.github.io/main/assets/0.jpg)](CoffeeOrdersDashboard.pdf)
 
 ## Where sales came from
 
@@ -39,4 +39,4 @@ This project used the dataset and tutorial guidance from [Mo Chen, Data with Mo]
 
 ---
 
-[Fardin Islam Mahin](https://fardiiin.github.io/) · [More projects](https://fardiiin.github.io/#work)
+[Fardin Islam Mahin](https://fxrdin.github.io/) · [More projects](https://fxrdin.github.io/#work)
